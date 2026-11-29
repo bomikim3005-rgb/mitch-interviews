@@ -2,10 +2,10 @@ conference,seed,team,wins,losses,pct,gb,ps_g,pa_g
 East,1,Philadelphia 76ers,16,5,.762,—,113.8,112.6
 East,2,Atlanta Hawks,12,6,.667,2.5,115.1,112.1
 East,3,Detroit Pistons,12,6,.667,2.5,112.8,106.7
-East,4,Boston Celtics,12,7,.632,3.0,110.9,102.1
+East,4,Miami Heat,12,7,.632,3.0,119.3,118.2
 East,5,New York Knicks,12,7,.632,3.0,109.4,103.4
-East,6,Miami Heat,11,7,.611,3.5,119.1,118.2
-East,7,Cleveland Cavaliers,9,10,.474,6.0,117.4,117.0
+East,6,Boston Celtics,12,8,.600,3.5,110.7,103.2
+East,7,Cleveland Cavaliers,9,11,.450,6.5,117.5,117.3
 East,8,Orlando Magic,8,10,.444,6.5,107.9,111.2
 East,9,Toronto Raptors,7,11,.389,7.5,112.2,111.0
 East,10,Chicago Bulls,7,12,.368,8.0,115.9,121.7
@@ -14,18 +14,18 @@ East,12,Indiana Pacers,6,14,.300,9.5,110.8,115.1
 East,13,Brooklyn Nets,5,14,.263,10.0,110.6,119.0
 East,14,Charlotte Hornets,4,14,.222,10.5,101.7,111.1
 East,15,Milwaukee Bucks,3,18,.143,13.0,109.0,119.4
-West,1,San Antonio Spurs,16,4,.800,—,116.3,105.5
-West,2,Los Angeles Lakers,15,4,.789,0.5,118.2,112.0
-West,3,Houston Rockets,15,5,.750,1.0,118.7,109.0
-West,4,Memphis Grizzlies,15,5,.750,1.0,119.8,110.6
-West,5,Minnesota Timberwolves,14,6,.700,2.0,115.8,106.2
-West,6,Portland Trail Blazers,13,6,.684,2.5,116.7,109.5
-West,7,Denver Nuggets,11,6,.647,3.5,116.2,115.0
-West,8,Dallas Mavericks,12,7,.632,3.5,112.8,111.7
-West,9,Golden State Warriors,10,9,.526,5.5,111.3,112.2
-West,10,Oklahoma City Thunder,10,10,.500,6.0,112.9,110.8
-West,11,Phoenix Suns,9,9,.500,6.0,113.6,114.9
-West,12,New Orleans Pelicans,6,14,.300,10.0,114.0,121.6
-West,13,Los Angeles Clippers,4,14,.222,11.0,109.6,116.7
-West,14,Utah Jazz,3,17,.150,13.0,107.8,115.6
-West,15,Sacramento Kings,2,16,.111,13.0,107.0,119.9
+West,1,San Antonio Spurs,17,4,.810,—,116.8,105.5
+West,2,Los Angeles Lakers,16,4,.800,0.5,117.4,111.2
+West,3,Houston Rockets,15,5,.750,1.5,118.7,109.0
+West,4,Memphis Grizzlies,15,6,.714,2.0,118.6,110.2
+West,5,Minnesota Timberwolves,14,6,.700,2.5,115.8,106.2
+West,6,Portland Trail Blazers,13,6,.684,3.0,116.7,109.5
+West,7,Denver Nuggets,11,6,.647,4.0,116.2,115.0
+West,8,Dallas Mavericks,12,7,.632,4.0,112.8,111.7
+West,9,Golden State Warriors,10,9,.526,6.0,111.3,112.2
+West,10,Oklahoma City Thunder,10,10,.500,6.5,112.9,110.8
+West,11,Phoenix Suns,9,9,.500,6.5,113.6,114.9
+West,12,New Orleans Pelicans,6,14,.300,10.5,114.0,121.6
+West,13,Los Angeles Clippers,4,14,.222,11.5,109.6,116.7
+West,14,Utah Jazz,3,17,.150,13.5,107.8,115.6
+West,15,Sacramento Kings,2,16,.111,13.5,107.0,119.9
