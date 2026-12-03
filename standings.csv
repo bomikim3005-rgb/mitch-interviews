@@ -17,7 +17,7 @@ East,15,Milwaukee Bucks,5,18,.217,13.0,110.2,119.0
 West,1,San Antonio Spurs,18,5,.783,—,117.3,106.8
 West,2,Houston Rockets,17,5,.773,0.5,118.3,109.1
 West,3,Los Angeles Lakers,17,5,.773,0.5,117.4,111.6
-West,4,Minnesota Timberwolves,16,6,.727,1.5,115.7,105.7
+West,4,Minnesota Timberwolves,17,6,.739,1.0,116.1,106.4
 West,5,Portland Trail Blazers,14,7,.667,3.0,115.9,109.7
 West,6,Memphis Grizzlies,15,8,.652,3.0,116.3,109.3
 West,7,Dallas Mavericks,12,9,.571,5.0,111.5,112.0
@@ -26,6 +26,6 @@ West,9,Golden State Warriors,11,10,.524,6.0,110.9,111.8
 West,10,Oklahoma City Thunder,11,11,.500,6.5,112.6,110.7
 West,11,Phoenix Suns,10,11,.476,7.0,112.3,113.6
 West,12,New Orleans Pelicans,7,16,.304,11.0,114.2,120.8
-West,13,Los Angeles Clippers,5,15,.250,11.5,109.0,115.0
+West,13,Los Angeles Clippers,5,16,.238,12.0,109.6,115.4
 West,14,Utah Jazz,5,17,.227,12.5,108.3,114.9
 West,15,Sacramento Kings,2,19,.095,15.0,106.2,119.2
