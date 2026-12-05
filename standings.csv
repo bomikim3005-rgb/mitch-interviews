@@ -1,19 +1,19 @@
 conference,seed,team,wins,losses,pct,gb,ps_g,pa_g
-East,1,Philadelphia 76ers,18,5,.783,—,113.6,111.5
-East,2,Miami Heat,14,7,.667,3.0,118.9,117.5
-East,3,Detroit Pistons,14,7,.667,3.0,111.5,105.6
-East,4,Boston Celtics,14,8,.636,3.5,111.0,103.0
-East,5,Atlanta Hawks,13,8,.619,4.0,115.3,112.2
-East,6,New York Knicks,12,10,.545,5.5,109.4,106.1
-East,7,Orlando Magic,10,10,.500,6.5,107.7,109.9
-East,8,Cleveland Cavaliers,10,12,.455,7.5,116.9,117.0
-East,9,Toronto Raptors,8,13,.381,9.0,112.4,111.5
-East,10,Chicago Bulls,8,13,.381,9.0,115.7,121.2
-East,11,Indiana Pacers,8,14,.364,9.5,112.2,114.9
-East,12,Washington Wizards,7,15,.318,10.5,109.9,116.5
-East,13,Brooklyn Nets,6,15,.286,11.0,110.5,118.1
-East,14,Charlotte Hornets,5,15,.250,11.5,102.2,110.3
-East,15,Milwaukee Bucks,5,18,.217,13.0,110.2,119.0
+East,1,Philadelphia 76ers,18,6,.750,—,112.9,111.3
+East,2,Miami Heat,14,7,.667,2.5,118.9,117.5
+East,3,Detroit Pistons,14,7,.667,2.5,111.5,105.6
+East,4,Atlanta Hawks,14,8,.636,3.0,115.0,111.6
+East,5,Boston Celtics,14,8,.636,3.0,111.0,103.0
+East,6,New York Knicks,12,10,.545,5.0,109.4,106.1
+East,7,Orlando Magic,10,10,.500,6.0,107.7,109.9
+East,8,Cleveland Cavaliers,10,12,.455,7.0,116.9,117.0
+East,9,Toronto Raptors,8,13,.381,8.5,112.4,111.5
+East,10,Chicago Bulls,8,13,.381,8.5,115.7,121.2
+East,11,Indiana Pacers,8,14,.364,9.0,112.2,114.9
+East,12,Washington Wizards,7,15,.318,10.0,109.9,116.5
+East,13,Brooklyn Nets,6,15,.286,10.5,110.5,118.1
+East,14,Charlotte Hornets,5,15,.250,11.0,102.2,110.3
+East,15,Milwaukee Bucks,5,18,.217,12.5,110.2,119.0
 West,1,San Antonio Spurs,18,5,.783,—,117.3,106.8
 West,2,Houston Rockets,17,5,.773,0.5,118.3,109.1
 West,3,Los Angeles Lakers,17,5,.773,0.5,117.4,111.6
