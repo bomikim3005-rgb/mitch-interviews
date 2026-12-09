@@ -1,9 +1,9 @@
 conference,seed,team,wins,losses,pct,gb,ps_g,pa_g
 East,1,Philadelphia 76ers,18,6,.750,—,112.9,111.3
-East,2,Boston Celtics,15,8,.652,2.5,111.3,103.0
+East,2,Boston Celtics,16,8,.667,2.0,111.3,102.7
 East,3,Miami Heat,14,8,.636,3.0,118.5,118.4
 East,4,Detroit Pistons,14,8,.636,3.0,111.1,106.1
-East,5,Atlanta Hawks,14,8,.636,3.0,115.0,111.6
+East,5,Atlanta Hawks,14,9,.609,3.5,114.2,111.6
 East,6,Orlando Magic,11,10,.524,5.5,108.2,109.7
 East,7,New York Knicks,12,11,.522,5.5,109.5,106.5
 East,8,Cleveland Cavaliers,10,13,.435,7.5,116.4,117.1
