@@ -7,25 +7,25 @@ East,5,Detroit Pistons,15,10,.600,2.5,110.7,106.3
 East,6,Orlando Magic,13,11,.542,4.0,109.3,108.8
 East,7,New York Knicks,14,12,.538,4.0,109.3,106.3
 East,8,Toronto Raptors,10,15,.400,7.5,112.7,111.9
-East,9,Cleveland Cavaliers,10,15,.400,7.5,114.9,117.9
-East,10,Chicago Bulls,10,15,.400,7.5,114.5,119.9
-East,11,Indiana Pacers,10,15,.400,7.5,113.3,114.1
+East,9,Chicago Bulls,10,15,.400,7.5,114.5,119.9
+East,10,Indiana Pacers,10,15,.400,7.5,113.3,114.1
+East,11,Cleveland Cavaliers,10,16,.385,8.0,114.8,117.9
 East,12,Brooklyn Nets,9,16,.360,8.5,110.9,116.4
 East,13,Washington Wizards,9,17,.346,9.0,108.9,115.8
 East,14,Charlotte Hornets,7,17,.292,10.0,102.7,109.5
 East,15,Milwaukee Bucks,5,22,.185,13.5,110.0,120.6
-West,1,San Antonio Spurs,21,5,.808,—,117.2,106.7
-West,2,Los Angeles Lakers,19,6,.760,1.5,117.2,111.7
-West,3,Minnesota Timberwolves,20,7,.741,1.5,116.0,107.2
-West,4,Houston Rockets,19,7,.731,2.0,117.8,109.7
-West,5,Memphis Grizzlies,18,9,.667,3.5,116.3,109.0
-West,6,Portland Trail Blazers,15,10,.600,5.5,114.0,110.6
-West,7,Dallas Mavericks,14,10,.583,6.0,113.0,111.6
-West,8,Denver Nuggets,13,10,.565,6.5,115.3,116.1
-West,9,Golden State Warriors,14,11,.560,6.5,113.4,113.0
-West,10,Oklahoma City Thunder,13,12,.520,7.5,113.2,110.7
-West,11,Phoenix Suns,11,14,.440,9.5,112.6,114.7
-West,12,New Orleans Pelicans,8,19,.296,13.5,114.3,120.0
-West,13,Utah Jazz,7,20,.259,14.5,110.6,115.9
-West,14,Los Angeles Clippers,5,19,.208,15.0,109.3,115.2
-West,15,Sacramento Kings,3,21,.125,17.0,106.3,118.6
+West,1,San Antonio Spurs,22,5,.815,—,117.2,107.0
+West,2,Los Angeles Lakers,19,6,.760,2.0,117.2,111.7
+West,3,Minnesota Timberwolves,20,7,.741,2.0,116.0,107.2
+West,4,Houston Rockets,19,7,.731,2.5,117.8,109.7
+West,5,Memphis Grizzlies,18,9,.667,4.0,116.3,109.0
+West,6,Dallas Mavericks,14,10,.583,6.5,113.0,111.6
+West,7,Denver Nuggets,14,10,.583,6.5,115.5,115.9
+West,8,Portland Trail Blazers,15,11,.577,6.5,113.8,110.9
+West,9,Golden State Warriors,14,11,.560,7.0,113.4,113.0
+West,10,Oklahoma City Thunder,13,12,.520,8.0,113.2,110.7
+West,11,Phoenix Suns,11,14,.440,10.0,112.6,114.7
+West,12,New Orleans Pelicans,8,19,.296,14.0,114.3,120.0
+West,13,Utah Jazz,7,20,.259,15.0,110.6,115.9
+West,14,Los Angeles Clippers,5,19,.208,15.5,109.3,115.2
+West,15,Sacramento Kings,3,21,.125,17.5,106.3,118.6
