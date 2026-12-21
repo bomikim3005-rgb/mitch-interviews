@@ -1,31 +1,31 @@
 conference,seed,team,wins,losses,pct,gb,ps_g,pa_g
-East,1,Boston Celtics,20,8,.714,—,113.7,104.1
-East,2,Philadelphia 76ers,19,9,.679,1.0,111.2,112.1
-East,3,Miami Heat,18,9,.667,1.5,118.4,116.0
-East,4,Atlanta Hawks,17,10,.630,2.5,113.9,111.5
-East,5,Detroit Pistons,16,11,.593,3.5,110.9,106.9
-East,6,New York Knicks,15,13,.536,5.0,109.4,106.6
-East,7,Orlando Magic,14,13,.519,5.5,108.4,108.7
-East,8,Toronto Raptors,12,16,.429,8.0,111.9,111.5
-East,9,Chicago Bulls,12,16,.429,8.0,114.7,118.9
-East,10,Indiana Pacers,11,16,.407,8.5,113.4,113.6
-East,11,Cleveland Cavaliers,11,17,.393,9.0,115.1,117.7
-East,12,Brooklyn Nets,10,18,.357,10.0,110.5,115.6
-East,13,Washington Wizards,10,19,.345,10.5,108.8,115.2
-East,14,Charlotte Hornets,9,18,.333,10.5,103.8,108.9
-East,15,Milwaukee Bucks,5,24,.172,15.5,110.1,120.6
-West,1,San Antonio Spurs,23,6,.793,—,116.4,106.6
-West,2,Los Angeles Lakers,22,6,.786,0.5,117.7,111.9
-West,3,Houston Rockets,21,8,.724,2.0,118.0,109.4
-West,4,Minnesota Timberwolves,20,9,.690,3.0,116.0,108.5
-West,5,Memphis Grizzlies,19,11,.633,4.5,115.1,109.5
-West,6,Portland Trail Blazers,17,11,.607,5.5,113.8,110.4
-West,7,Dallas Mavericks,16,11,.593,6.0,113.7,111.7
-West,8,Denver Nuggets,14,12,.538,7.5,115.1,116.1
-West,9,Oklahoma City Thunder,14,13,.519,8.0,113.0,110.7
-West,10,Golden State Warriors,14,13,.519,8.0,113.1,113.7
-West,11,Phoenix Suns,14,14,.500,8.5,112.9,113.7
-West,12,New Orleans Pelicans,8,21,.276,15.0,114.2,119.9
-West,13,Utah Jazz,7,22,.241,16.0,110.7,117.4
-West,14,Los Angeles Clippers,5,21,.192,16.5,108.3,115.1
-West,15,Sacramento Kings,4,22,.154,17.5,106.8,118.1
+East,1,Boston Celtics,21,8,.724,—,113.8,104.5
+East,2,Philadelphia 76ers,19,9,.679,1.5,111.2,112.1
+East,3,Miami Heat,19,9,.679,1.5,118.5,115.6
+East,4,Atlanta Hawks,17,11,.607,3.5,113.7,111.8
+East,5,Detroit Pistons,16,12,.571,4.5,111.0,107.3
+East,6,New York Knicks,15,13,.536,5.5,109.4,106.6
+East,7,Orlando Magic,14,13,.519,6.0,108.4,108.7
+East,8,Toronto Raptors,12,16,.429,8.5,111.9,111.5
+East,9,Chicago Bulls,12,16,.429,8.5,114.7,118.9
+East,10,Indiana Pacers,12,16,.429,8.5,114.1,113.9
+East,11,Cleveland Cavaliers,12,17,.414,9.0,115.3,117.6
+East,12,Brooklyn Nets,10,18,.357,10.5,110.5,115.6
+East,13,Washington Wizards,10,19,.345,11.0,108.8,115.2
+East,14,Charlotte Hornets,9,18,.333,11.0,103.8,108.9
+East,15,Milwaukee Bucks,5,25,.167,16.5,109.8,120.5
+West,1,San Antonio Spurs,24,6,.800,—,116.2,106.3
+West,2,Los Angeles Lakers,22,6,.786,1.0,117.7,111.9
+West,3,Houston Rockets,21,8,.724,2.5,118.0,109.4
+West,4,Minnesota Timberwolves,20,9,.690,3.5,116.0,108.5
+West,5,Memphis Grizzlies,19,11,.633,5.0,115.1,109.5
+West,6,Portland Trail Blazers,17,11,.607,6.0,113.8,110.4
+West,7,Dallas Mavericks,16,11,.593,6.5,113.7,111.7
+West,8,Denver Nuggets,14,12,.538,8.0,115.1,116.1
+West,9,Oklahoma City Thunder,15,13,.536,8.0,113.3,110.7
+West,10,Golden State Warriors,15,13,.536,8.0,113.2,113.2
+West,11,Phoenix Suns,14,14,.500,9.0,112.9,113.7
+West,12,New Orleans Pelicans,8,22,.267,16.0,113.6,119.5
+West,13,Utah Jazz,7,23,.233,17.0,110.8,117.4
+West,14,Los Angeles Clippers,5,22,.185,17.5,108.9,115.7
+West,15,Sacramento Kings,4,23,.148,18.5,106.8,118.1
